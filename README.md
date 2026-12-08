@@ -1,19 +1,11 @@
-# Hi there, I'm Abdelrahman Fathy 👋
+ Hi, I'm Abdelrahman Fathy.
 
-### 🎓 AI & Machine Learning Student | Data Science Enthusiast
+I'm an Artificial Intelligence student at the Faculty of Computers and Information, Zagazig National University. I work on data science and machine learning projects, focusing on cleaning data, analyzing patterns, and building predictive models with Python.
 
-I'm an Artificial Intelligence student at the Faculty of Computers and Information. I'm passionate about exploring data, building intelligent systems, and developing machine learning models to solve real-world problems.
+Languages and Tools:
 
----
+Languages: Python, SQL
 
-### 🛠️ Languages & Tools
-- *Languages:* Python, C++, SQL
-- *AI / Data Science:* Machine Learning, Data Analysis, Algorithms, Computer Vision
-- *Developer Tools:* Git, GitHub, VS Code
+Data Science and ML: Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Streamlit
 
----
-
-### 🌐 Connect with Me
-- *LinkedIn:* [Abdelrahman Fathy](https://www.linkedin.com/in/abdelrahman-fathy-15588738b)
-- *Email:* abdelrahmanfathy028@gmail.com
--
+Tools: GitHub, VS Code, Jupyter Notebook, Google Colab
